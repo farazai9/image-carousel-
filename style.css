@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:500,800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  background-color: #f7f9f6;
+  color: #333;
+}
+
+/* Hero Section */
+.heroImage {
+  width: 100%;
+  height: 250px;
+  position: relative;
+  background-color: #2c3e50;
+}
+
+.heroImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(60%);
+}
+
+.welcomeText {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.welcomeText .text {
+  text-align: center;
+}
+
+.text strong {
+  font-size: 22px;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.text em {
+  color: #ddd;
+  font-size: 14px;
+}
+
+/* Container & Carousel 1 */
+.container {
+  width: 100%;
+  padding: 30px 0px;
+}
+
+.carousel-1 {
+  display: flex;
+  width: 100%;
+  height: 350px;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.images {
+  height: 100%;
+  width: 600px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  position: relative;
+}
+
+.imagebox {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.imagebox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+.imagebox img:first-child {
+  display: block;
+}
+
+/* Paragraphs & Titles */
+.paragraph, .category-section {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.title, .category-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.textContent .text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Carousel 2 */
+.carousel-2 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.wrapper {
+  width: 80%;
+  max-width: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wrapper .slider {
+  width: 75%;
+  overflow: hidden;
+}
+
+.slider .box {
+  width: 100%;
+  display: none;
+}
+
+.box .img,
+.box .txt {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.txt .content {
+  width: 100%;
+  font-size: 13px;
+  padding: 10px;
+  text-align: center;
+  margin-top: 10px;
+  color: #444;
+}
+
+#prevBtn,
+#nextBtn {
+  background: #2e7d32;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.3s;
+}
+
+#prevBtn:hover,
+#nextBtn:hover {
+  background: #1b5e20;
+}
+
+/* Accordion Box */
+.accordion-box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.accordion {
+  display: flex;
+  width: 80%;
+  max-width: 800px;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  border-radius: 15px;
+  padding: 30px;
+  gap: 20px;
+}
+
+.accordion .image-box {
+  width: 35%;
+  height: 180px;
+}
+
+.accordion .image-box img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+
+.accordion .accordion-text {
+  width: 65%;
+}
+
+.accordion-text .title {
+  text-align: left;
+  font-size: 20px;
+}
+
+.accordion-text ul {
+  list-style: none;
+}
+
+.accordion-text li {
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.accordion-text li .question-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accordion-text li .question-arrow .question {
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+.accordion-text li .question-arrow .arrow {
+  font-size: 20px;
+  color: #595959;
+  transition: all 0.3s ease;
+}
+
+.accordion-text li .answer {
+  display: none;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.accordion-text li.showAnswer .answer {
+  display: block;
+}
+
+.accordion-text li.showAnswer .question-arrow .arrow {
+  transform: rotate(-180deg);
+  color: #2e7d32;
+}
+
+.accordion-text li:hover .question-arrow .question,
+.accordion-text li:hover .question-arrow .arrow {
+  color: #2e7d32;
+}
